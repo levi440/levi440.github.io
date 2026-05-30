@@ -1,0 +1,231 @@
+/* 重置默认样式 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+/* 导航栏样式 */
+.navbar {
+    background-color: hsla(212, 83%, 47%, 0.5) ;
+    padding: 1rem;
+    display: flex;
+    justify-content: start;
+    align-items: stretch;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.logoimg {
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+  
+    display: inline-block;
+}
+
+
+
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    
+}
+
+.nav-links li a {
+    color: #fff;
+    text-decoration: none;
+    padding: 5rem 3rem;
+    transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+    color: #3498db;
+}
+
+/* 主要内容区布局 */
+.main-container {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+    display: flex;
+    flex-direction: row-reverse;
+    
+    gap: 1rem;
+}
+
+/* 文章列表样式 */
+.content {
+    flex: 1;
+    min-width: 0;
+    min-height: 100vh; 
+}
+
+.post {
+    background: #fff;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.post iframe {
+    width: 100%;
+    height: 500px;
+    
+    border-radius: 8px;
+    
+}
+
+.post h2 {
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+}
+
+.post-meta {
+    color: #666;
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+}
+.post-img img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.read-more {
+    display: inline-block;
+    color: #3498db;
+    text-decoration: none;
+    margin-top: 1rem;
+}
+
+.read-more:hover {
+    text-decoration: underline;
+}
+
+/* 侧边栏样式弄了老半天，晕头转向的 */
+.sidebar {
+    width: 200px;
+    
+    
+    flex-shrink: 0;
+    margin-left:1rem;
+    
+}
+
+.widget {
+    background: #fff;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 5rem;
+    z-index: 100;
+}
+
+.widget h3 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+    text-align: center;
+}.widget p {
+    color: #666;
+    font-size: 0.7rem;
+    margin-bottom: 1rem;
+}
+
+.avatar {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin: 1rem ;
+    display:block;
+}
+.side-links {
+    display: flex;
+    flex-direction: row;
+
+    
+}
+.side-links li {
+    flex: 1;
+    justify-content: space-between;
+    
+}
+
+
+
+/* 页脚样式 */
+.footer {
+    background: #2c3e50;
+    color: #fff;
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 2rem;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    .main-container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        margin-right: 0;
+        order: 2; 
+    }
+
+    .widget {
+        position: relative;
+        top: 0;
+    }
+
+    .content {
+        order: 1; 
+    }
+
+    .navbar {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav-links {
+        margin-top: 1rem;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-links li {
+        margin: 0.5rem;
+    }
+}
+
+/* 动画效果 */
+.post, .widget {
+    transition: transform 0.3s ease;
+}
+
+.post:hover, .widget:hover {
+    transform: translateY(-5px);
+}
+.side-links li a {
+    color: #3498db;
+    text-decoration: none;
+    
+    transition: color 0.3s ease;
+}
+.side-links li a:hover {
+    color: #3498db;
+    transform: translateY(-5px);
+}
